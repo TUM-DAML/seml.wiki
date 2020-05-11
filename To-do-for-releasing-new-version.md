@@ -1,5 +1,5 @@
 1. Update version in `setup.py` and `seml/__init__.py`
-2. Commit changes as `Update version`
+2. Commit changes: `git commit -m "Update version"`
 3. Remove old wheels: `rm -r build dist seml.egg-info`
 4. Generate distribution archives: `python setup.py sdist bdist_wheel`
 5. Push to PyPI: `python -m twine upload --repository pypi dist/*`
