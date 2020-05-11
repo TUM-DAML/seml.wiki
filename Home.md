@@ -1,1 +1,1 @@
-Welcome to the seml wiki!
+Welcome to the SEML wiki!
