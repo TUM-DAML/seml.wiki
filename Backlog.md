@@ -4,10 +4,10 @@ Possible and planned features:
 - SEML partition on personal node for Slurm tests
 - Warning if parameter defined twice on same level
 - `jupyter` command for starting a Slurm job with a Jupyter notebook
-- `--interactive` option: Supersedes `--output-to-console`. If not local: start interactive job and connect with its output (this enables debugging on the cluster)
+- `--interactive` option: If not local: start interactive job and connect with its output. This enables debugging on the cluster. Supersedes `--output-to-console`.
 - investigate why `queue` command became so slow
 - integrate with Tensorboard HParams for nicer evaluation
-- detect Slurm state instead of only killed
+- detect any Slurm state instead of only whether the job got killed
 
 Low priority:
 - Automatic hyperparameter optimization (via Sherpa, hyperopt, Optuna?) -> parallel, on Cluster
