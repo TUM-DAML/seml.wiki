@@ -10,7 +10,7 @@ Possible and planned features:
 - detect any Slurm state instead of only whether the job got killed
 
 Low priority:
+- Integrate with PyTorch Lightning (?)
 - Automatic hyperparameter optimization (via Sherpa, hyperopt, Optuna?) -> parallel, on Cluster
-- Integrate with PyTorch Lightning
 - Job chaining via sbatch `--dependency`
 - suspend and restart experiments
