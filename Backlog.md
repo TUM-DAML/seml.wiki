@@ -3,6 +3,7 @@ Possible and planned features:
 - Tests
 - SEML partition on personal node for Slurm tests
 - Warning if parameter defined twice on same level, priority for more specific parameters. Current bug: Parameter defined twice -> creates duplicate experiments
+- Detect duplicates within one config
 - `jupyter` command for starting a Slurm job with a Jupyter notebook
 - `--interactive` option: If not local: start interactive job and connect with its output. This enables debugging on the cluster. Supersedes `--output-to-console`.
 - investigate why `queue` command became so slow
