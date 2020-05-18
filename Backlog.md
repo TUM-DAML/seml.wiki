@@ -9,6 +9,7 @@ Possible and planned features:
 - investigate why `queue` command became so slow
 - integrate with Tensorboard HParams for nicer evaluation
 - detect any Slurm state instead of only whether the job got killed
+- Recommend using separate DB for each user. Maybe provide installation instructions?
 
 Low priority:
 - Integrate with PyTorch Lightning (what would this even mean? Some convenience functions?)
