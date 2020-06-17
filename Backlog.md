@@ -1,5 +1,4 @@
 Possible and planned features:
-- optional mongodb_config for get_results
 - Proper documentation via readthedocs
 - Tests
 - SEML partition on personal node for Slurm tests
