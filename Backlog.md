@@ -2,6 +2,7 @@ Possible and planned features:
 - Proper documentation via readthedocs
 - Tests
 - Local jobs as workers: Get jobs from PENDING pool, don't just run predefined list.
+- output_to_console should print _also_ to console; disable file output separately.
 - SEML partition on personal node for Slurm tests
 - Warning if parameter defined twice on same level, priority for more specific parameters. Current bug: Parameter defined twice on different levels -> creates duplicate experiments
 - Detect duplicates within one config
