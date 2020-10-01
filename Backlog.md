@@ -2,12 +2,12 @@ Possible and planned features:
 - Proper documentation via readthedocs
 - Tests
 - Local jobs as workers: Get jobs from PENDING pool, don't just run predefined list.
-- output_to_console should print _also_ to console; disable file output separately.
 - SEML partition on personal node for Slurm tests
 - Warning if parameter defined twice on same level, priority for more specific parameters. Current bug: Parameter defined twice on different levels -> creates duplicate experiments
 - Detect duplicates within one config
 - `jupyter` command for starting a Slurm job with a Jupyter notebook
-- `--interactive` option: If not local: start interactive job and connect with its output. This enables debugging on the cluster. Supersedes `--output-to-console`.
+- `output_to_console` should print _also_ to console; disable file output separately.
+- `--interactive` option: If not local: start interactive job and connect with its output. This enables debugging on the cluster. Partially supersedes `--output-to-console`.
 - investigate why `queue` command became so slow
 - integrate with Tensorboard HParams for nicer evaluation
 - detect any Slurm state instead of only whether the job got killed
