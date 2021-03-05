@@ -5,7 +5,7 @@ Possible and planned features:
 - Specify arg types -> Handle number collection name correctly
 - Local jobs as workers: Get jobs from PENDING pool, don't just run predefined list.
 - SEML partition on personal node for Slurm tests
-- Warning if parameter defined twice on same level, priority for more specific parameters. Current bug: Parameter defined twice on different levels -> creates duplicate experiments
+- ~Warning if parameter defined twice on same level, priority for more specific parameters. Current bug: Parameter defined twice on different levels -> creates duplicate experiments~ (8240045)
 - ~Detect duplicates within one config~ (a37d016)
 - `jupyter` command for starting a Slurm job with a Jupyter notebook
 - `output_to_console` should print _also_ to console; disable file output separately.
