@@ -6,7 +6,7 @@ Possible and planned features:
 - Local jobs as workers: Get jobs from PENDING pool, don't just run predefined list.
 - SEML partition on personal node for Slurm tests
 - Warning if parameter defined twice on same level, priority for more specific parameters. Current bug: Parameter defined twice on different levels -> creates duplicate experiments
-- Detect duplicates within one config
+- ~Detect duplicates within one config~ (a37d016)
 - `jupyter` command for starting a Slurm job with a Jupyter notebook
 - `output_to_console` should print _also_ to console; disable file output separately.
 - `--interactive` option: If not local: start interactive job and connect with its output. This enables debugging on the cluster. Partially supersedes `--output-to-console`.
