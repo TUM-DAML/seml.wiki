@@ -2,7 +2,7 @@ Possible and planned features:
 - Proper documentation via readthedocs
 - Tests
 - Option to suppress saving code
-- Specify arg types -> Handle number collection name correctly
+- Handle number collection name correctly
 - Local jobs as workers: Get jobs from PENDING pool, don't just run predefined list.
 - SEML partition on personal node for Slurm tests
 - ~Warning if parameter defined twice on same level, priority for more specific parameters. Current bug: Parameter defined twice on different levels -> creates duplicate experiments~ (8240045)
