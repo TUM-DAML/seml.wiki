@@ -10,7 +10,7 @@ Possible and planned features:
 - `jupyter` command for starting a Slurm job with a Jupyter notebook
 - `--output-to-console` still outputs to file.
 - `--no-file-output` argument.
-- Make `--debug` work with Slurm.
+- Make `--debug` work with Slurm via interactive jobs (srun).
 - investigate why `queue` command became so slow
 - integrate with Tensorboard HParams for nicer evaluation
 - detect any Slurm state instead of only whether the job got killed
