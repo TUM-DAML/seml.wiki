@@ -11,7 +11,6 @@ Possible and planned features:
 - `--output-to-console` still outputs to file.
 - `--no-file-output` argument.
 - Make `--debug` work with Slurm via interactive jobs (srun).
-- investigate why `queue` command became so slow
 - integrate with Tensorboard HParams for nicer evaluation
 - detect any Slurm state instead of only whether the job got killed
 - Recommend using separate DB for each user. Maybe provide installation instructions?
