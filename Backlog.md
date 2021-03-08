@@ -8,7 +8,7 @@ Possible and planned features:
 - ~Warning if parameter defined twice on same level, priority for more specific parameters. Current bug: Parameter defined twice on different levels -> creates duplicate experiments~ (8240045)
 - ~Detect duplicates within one config~ (a37d016)
 - `jupyter` command for starting a Slurm job with a Jupyter notebook
-- `output_to_console` should print _also_ to console; disable file output separately.
+- `output_to_console` -> `no_file_output`
 - `--interactive` option: If not local: start interactive job and connect with its output. This enables debugging on the cluster. Partially supersedes `--output-to-console`.
 - investigate why `queue` command became so slow
 - integrate with Tensorboard HParams for nicer evaluation
