@@ -9,7 +9,8 @@ Possible and planned features:
 - ~Detect duplicates within one config~ (a37d016)
 - `jupyter` command for starting a Slurm job with a Jupyter notebook
 - `output_to_console` -> `no_file_output`
-- `--interactive` option: If local: Output to console. If not local: start interactive job and connect with its output. This enables debugging on the cluster. Implied by `--debug`.
+- `--interactive` option: If local: Output to console. If not local: start interactive job and connect with its output. This enables debugging on the cluster. Implied by `--debug`. Implies `--num_exps 1`.
+- `--debug` implies "`--verbose --num-exps 1 --unobserved --post-mortem --interactive`"
 - investigate why `queue` command became so slow
 - integrate with Tensorboard HParams for nicer evaluation
 - detect any Slurm state instead of only whether the job got killed
