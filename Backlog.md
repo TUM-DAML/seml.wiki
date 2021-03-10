@@ -15,6 +15,7 @@ Possible and planned features:
 - detect any Slurm state instead of only whether the job got killed
 - Recommend using separate DB for each user. Maybe provide installation instructions?
 - Make Sacred optional (makes SEML easier for beginners, and Sacred might be discontinued at some point)
+- No fixed/grid/random in subdictionary -> currently no error, just ignores values
 
 Low priority:
 - Integrate with PyTorch Lightning (what would this even mean? Some convenience functions?)
