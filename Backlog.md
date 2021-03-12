@@ -1,4 +1,4 @@
-Possible and planned features:
+Version 0.3:
 - ~Option to suppress saving code~ (d91a5c4)
 - ~Handle number collection name correctly~ (91c6526)
 - ~Local jobs as workers: Get jobs from PENDING pool, don't just run predefined list.~ (#34)
@@ -10,6 +10,8 @@ Possible and planned features:
 - Make `--debug` work with Slurm via interactive jobs (srun).
 - No fixed/grid/random in subdictionary -> currently no error, just ignores values
 - sbatch_options templates for easier management of commonly used combinations
+
+Possible and planned features:
 - Proper documentation via readthedocs
 - Tests
 - integrate with Tensorboard HParams for nicer evaluation
