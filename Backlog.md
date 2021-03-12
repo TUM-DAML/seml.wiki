@@ -1,12 +1,12 @@
 Possible and planned features:
 - ~Option to suppress saving code~ (d91a5c4)
 - ~Handle number collection name correctly~ (91c6526)
-- Local jobs as workers: Get jobs from PENDING pool, don't just run predefined list. (#34)
+- ~Local jobs as workers: Get jobs from PENDING pool, don't just run predefined list.~ (#34)
 - ~Warning if parameter defined twice on same level, priority for more specific parameters. Current bug: Parameter defined twice on different levels -> creates duplicate experiments~ (#31)
 - ~Detect duplicates within one config~ (#31)
 - ~`jupyter` command for starting a Slurm job with a Jupyter notebook~ (0617374)
-- `--output-to-console` still outputs to file. (#34)
-- `--no-file-output` argument. (#34)
+- ~`--output-to-console` still outputs to file.~ (#34)
+- ~`--no-file-output` argument.~ (#34)
 - Make `--debug` work with Slurm via interactive jobs (srun).
 - No fixed/grid/random in subdictionary -> currently no error, just ignores values
 - Proper documentation via readthedocs
