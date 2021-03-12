@@ -9,7 +9,7 @@ Version 0.3:
 - ~`--no-file-output` argument.~ (#34)
 - Make `--debug` work with Slurm via interactive jobs (srun).
 - No fixed/grid/random in subdictionary -> currently no error, just ignores values
-- sbatch_options templates for easier management of commonly used combinations
+- `sbatch_options` templates in `settings.py` for easier management of commonly used combinations (e.g. cpu vs. gpu queue)
 
 Possible and planned features:
 - Proper documentation via readthedocs
