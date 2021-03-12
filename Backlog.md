@@ -9,6 +9,7 @@ Possible and planned features:
 - ~`--no-file-output` argument.~ (#34)
 - Make `--debug` work with Slurm via interactive jobs (srun).
 - No fixed/grid/random in subdictionary -> currently no error, just ignores values
+- sbatch_options templates for easier management of commonly used combinations
 - Proper documentation via readthedocs
 - Tests
 - integrate with Tensorboard HParams for nicer evaluation
