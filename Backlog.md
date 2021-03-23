@@ -12,6 +12,7 @@ Version 0.3:
 - `sbatch_options` templates in `settings.py` for easier management of commonly used combinations (e.g. cpu vs. gpu partition, phd vs. regular QoS) (Daniel)
 - Detect duplicates within the same block. (Johannes)
 - Custom errors without stack traces (Johannes)
+- Cancel stolen Slurm jobs
 
 Possible and planned features:
 - Proper documentation via readthedocs
