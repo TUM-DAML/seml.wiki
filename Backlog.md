@@ -15,6 +15,7 @@ Version 0.3:
 - `sbatch_options` templates in `settings.py` for easier management of commonly used combinations (e.g. cpu vs. gpu partition, phd vs. regular QoS) (Daniel)
 
 Possible and planned features:
+- SEML portable mode for publishing source code
 - Proper documentation via readthedocs
 - Tests
 - integrate with Tensorboard HParams for nicer evaluation
