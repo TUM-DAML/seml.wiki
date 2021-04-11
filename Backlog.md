@@ -13,7 +13,7 @@ Version 0.3:
 - Custom errors without stack traces (#38)
 - No fixed/grid/random in subdictionary -> currently no error, just ignores values (Daniel)
 - `sbatch_options` templates in `settings.py` for easier management of commonly used combinations (e.g. cpu vs. gpu partition, phd vs. regular QoS) (Daniel)
-- Clean up some old deprecations (Johannes, before release)
+- Clean up some old deprecations (Johannes, just before release)
 
 Possible and planned features:
 - SEML portable mode for publishing source code
