@@ -9,10 +9,10 @@ Version 0.3:
 - ~`--no-file-output` argument.~ (#34)
 - ~~Make `--debug` work with Slurm via interactive jobs (srun).~~ (#36)
 - ~~Cancel stolen Slurm jobs~~
-- Detect duplicates within the same block (#37)
-- Custom errors without stack traces (#38)
-- No fixed/grid/random in subdictionary -> currently no error, just ignores values (Daniel)
-- `sbatch_options` templates in `settings.py` for easier management of commonly used combinations (e.g. cpu vs. gpu partition, phd vs. regular QoS) (Daniel)
+- ~~Detect duplicates within the same block~~ (#37)
+- ~~Custom errors without stack traces~~ (#38)
+- ~~No fixed/grid/random in subdictionary -> currently no error, just ignores values~~
+- `sbatch_options` templates in `settings.py` for easier management of commonly used combinations (e.g. cpu vs. gpu partition, phd vs. regular QoS)~~
 - Clean up some old deprecations (Johannes, just before release)
 
 Possible and planned features:
