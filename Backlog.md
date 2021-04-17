@@ -8,7 +8,7 @@ Possible and planned features:
 
 Low priority:
 - Job chaining via sbatch `--dependency`
-- suspend and restart experiments
+- suspend (and then restart) experiments
 - Integrate with PyTorch Lightning (what would this even mean? Some convenience functions?)
 - Automatic hyperparameter optimization (via Sherpa, hyperopt, Optuna?) -> parallel, on Cluster
 - Make Sacred optional (makes SEML easier for beginners, and Sacred might be discontinued at some point)
