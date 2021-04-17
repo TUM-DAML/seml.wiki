@@ -2,7 +2,7 @@ Possible and planned features:
 - Proper documentation via readthedocs
 - Tests
 - detect Slurm state instead of only whether the job got killed, reflect in database (raw (last seen), seml-equivalent); potentially remove KILLED state, add "reason" field instead
-- SEML portable mode for publishing source code
+- SEML portable mode for publishing source code: Start local experiment directly from config (no MongoDB and Slurm, only Sacred)
 - integrate with Tensorboard HParams for nicer evaluation
 - Pausing experiments (hold/stop/suspend)
 - Recommend using separate DB for each user. Maybe provide installation instructions?
