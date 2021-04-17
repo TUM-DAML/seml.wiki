@@ -3,7 +3,8 @@ Possible and planned features:
 - Tests
 - SEML portable mode for publishing source code
 - integrate with Tensorboard HParams for nicer evaluation
-- detect any Slurm state instead of only whether the job got killed
+- detect Slurm state instead of only whether the job got killed, reflect in database (raw, seml-equivalent)
+- Pausing experiments (hold/stop/suspend)
 - Recommend using separate DB for each user. Maybe provide installation instructions?
 
 Low priority:
