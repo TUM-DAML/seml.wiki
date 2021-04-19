@@ -1,6 +1,7 @@
 Possible and planned features:
 - Proper documentation via readthedocs
 - Tests
+- Pass "Batch job submission failed" errors to user
 - detect Slurm state instead of only whether the job got killed, reflect in database (raw (last seen), seml-equivalent); potentially remove KILLED state, add "reason" field instead; remove detect-killed, make `seml status` the primary way of detecting Slurm states
 - SEML portable mode for publishing source code: Start local experiment directly from config (no MongoDB and Slurm, only Sacred)
 - integrate with Tensorboard HParams for nicer evaluation
