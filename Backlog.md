@@ -1,6 +1,7 @@
 Possible and planned features:
 - Proper documentation via readthedocs
 - Tests
+- Raise error when setting both a value and a sub-value, e.g. `a` and `a.b`
 - Pass "Batch job submission failed" errors to user
 - detect Slurm state instead of only whether the job got killed, reflect in database (raw (last seen), seml-equivalent); potentially remove KILLED state, add "reason" field instead; remove detect-killed, make `seml status` the primary way of detecting Slurm states
 - `seml pause` command. Detecting paused experiments requires parsing the REASON field. We could print the REASON for pending experiments also with `seml status`.
