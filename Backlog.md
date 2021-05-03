@@ -1,11 +1,11 @@
 Possible and planned features:
 - Proper documentation via readthedocs
 - Tests
+- define multiple (redundant) MongoDB instances to leverage our MongoDB replica. (https://pymongo.readthedocs.io/en/stable/examples/high_availability.html)
 - Raise error when setting both a value and a sub-value, e.g. `a` and `a.b`
 - Pass "Batch job submission failed" errors to user
 - detect Slurm state instead of only whether the job got killed, reflect in database (raw (last seen), seml-equivalent); potentially remove KILLED state, add "reason" field instead; remove detect-killed, make `seml status` the primary way of detecting Slurm states
 - `seml pause` command. Detecting paused experiments requires parsing the REASON field. We could print the REASON for pending experiments also with `seml status`.
-- define multiple (redundant) MongoDB instances, to leverage our MongoDB replica.
 - SEML portable mode for publishing source code: Start local experiment directly from config (no MongoDB and Slurm, only Sacred)
 - integrate with Tensorboard HParams for nicer evaluation
 - Pausing experiments (hold/stop/suspend)
