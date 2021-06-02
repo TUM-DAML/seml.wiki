@@ -9,6 +9,7 @@ Possible and planned features:
 - SEML portable mode for publishing source code: Start local experiment directly from config (no MongoDB and Slurm, only Sacred)
 - integrate with Tensorboard HParams for nicer evaluation
 - Pausing experiments (hold/stop/suspend)
+- Override config parameters via command line argument
 - Recommend using separate DB for each user. Maybe provide installation instructions?
 
 Low priority:
