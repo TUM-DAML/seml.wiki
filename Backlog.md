@@ -11,7 +11,7 @@ Possible and planned features:
 - integrate with Tensorboard HParams for nicer evaluation
 - Pausing experiments (hold/stop/suspend)
 - Override config parameters via command line argument
-- Ability to manually select a `mongodb.config` in the yaml
+- Ability to manually select a `mongodb.config` in the command (or yaml?)
 - Recommend using separate DB for each user. Maybe provide installation instructions?
 
 Low priority:
