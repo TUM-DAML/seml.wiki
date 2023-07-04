@@ -1,5 +1,6 @@
 1. Update version in `setup.py` and `seml/__init__.py`
-2. Update docs vai `_SEML_COMPLETE=1 typer seml.__main__ utils docs --name seml --output docs.md`
+2. Update docs via `_SEML_COMPLETE=1 typer seml.__main__ utils docs --name seml --output docs.md`
+   * You need [typer-cli](https://github.com/tiangolo/typer-cli) but while the requirements are not updated use a [fork](https://github.com/n-gao/typer-cli/tree/relaxed_0_9) (the branch is important).
 3. Commit and push changes: `git commit -m "Update version"`, `git push`
 4. Remove old wheels: `rm -r build dist seml.egg-info`
 5. Generate distribution archives: `python setup.py sdist bdist_wheel`
