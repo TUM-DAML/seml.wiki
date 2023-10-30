@@ -3,7 +3,7 @@
    * You need [typer-cli](https://github.com/tiangolo/typer-cli) but while the requirements are not updated use a [fork](https://github.com/n-gao/typer-cli/tree/relaxed_0_9) (the branch is important).
 3. Commit and push changes: `git commit -m "Update version"`, `git push`
 4. Remove old wheels: `rm -r build dist seml.egg-info`
-5. Generate distribution archives: `python setup.py sdist bdist_wheel`
+5. Generate distribution archives: `python -m build` (old: `python setup.py sdist bdist_wheel`)
 6. Push to PyPI: `python -m twine upload --repository pypi dist/*`
 7. Publish on Anaconda
    1. The conda package is managed in [seml-feedstock](https://github.com/conda-forge/seml-feedstock) (the repository is managed by `n.gao@tum.de`, write a mail if you need access)
