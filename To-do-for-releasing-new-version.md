@@ -1,5 +1,5 @@
 1. Update version in `setup.py` and `seml/__init__.py`
-2. Update docs via `_SEML_COMPLETE=1 typer seml.__main__ utils docs --name seml --output docs.md`
+2. Update docs via `_SEML_DOCS=1 typer seml.__main__ utils docs --name seml --output docs.md`
 3. Commit and push changes: `git commit -m "Update version"`, `git push`
 4. Remove old wheels: `rm -r build dist seml.egg-info`
 5. Generate distribution archives: `python -m build` (old: `python setup.py sdist bdist_wheel`)
